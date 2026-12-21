@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecommerce-search-platform"
+version = "1.0.0"
+description = "BM25 product search platform: facets, autocomplete, analytics, CLI and API (stdlib only)"
+authors = [{ name = "Ammar" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+ecommerce-search = "ecommerce_search.cli:main"
+
+[tool.setuptools]
+packages = ["ecommerce_search"]
