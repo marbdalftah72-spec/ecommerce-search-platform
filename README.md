@@ -91,3 +91,14 @@ Ammar, AI Engineer.
 ## License
 
 MIT — see `LICENSE`.
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Ecommerce Search cover](https://capsule-render.vercel.app/api?type=waving&color=0:ff9966,100:ff5e62&height=160&section=header&text=Ecommerce%20Search&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Ecommerce Search repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=ecommerce-search-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
